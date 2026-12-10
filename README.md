@@ -6,6 +6,26 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## OpsRelay — Multi-workspace Operations Hub
+
+An original PostgreSQL, FastAPI and React application for signed order intake,
+role-bound approvals and durable webhook delivery. Includes authenticated company
+workspaces, PostgreSQL row-level policies, owner/operator/viewer permissions,
+transactional outbox jobs, bounded retries, dead letters, replay and an audit trail.
+
+Verified with 27 backend checks and 14 Chromium scenarios across two companies and
+three roles. A native failure test kills the sender after the receiver accepts an
+order; restart recovers the lease and returns the original receipt without repeating
+the reference receiver's effect.
+
+The demonstration uses synthetic orders and a separate actual local HTTP receiver.
+Public hosting, external provider adapters, payment execution and production
+availability are outside this release.
+
+[Explore the workflow, crash-recovery evidence and operational handover →](https://github.com/SemmAlexx/opsrelay)
+
+<a href="https://github.com/SemmAlexx/opsrelay"><img src="https://raw.githubusercontent.com/SemmAlexx/opsrelay/6417d5e3991376e3ff7c2a4d2e0a4c8611890d86/docs/images/overview.png" alt="Actual OpsRelay PostgreSQL workspace showing signed orders, approval queues and recorded delivery outcomes" width="800"></a>
+
 ## CiteDesk — Local Document Q&A
 
 An original React / TypeScript and FastAPI knowledge workspace with PDF uploads,
@@ -110,4 +130,4 @@ component and browser checks. The underlying slider design remains upstream work
 ---
 
 **Technologies used in these repositories:** Astro, React, TypeScript, Three.js,
-Flutter, Dart, Python, FastAPI, SQLite, ONNX, MLX, PySide6, Vue and Playwright.
+Flutter, Dart, Python, FastAPI, PostgreSQL, SQLite, ONNX, MLX, PySide6, Vue and Playwright.
