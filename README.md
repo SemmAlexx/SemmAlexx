@@ -6,6 +6,24 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## DirectoryGate — Identity Lifecycle Workspace
+
+An original FastAPI and React application with actual local Keycloak OIDC sign-in
+using authorization code and PKCE. Includes two isolated identity realms, a
+documented SCIM 2.0 subset, directory-scoped credentials, Users/Groups lifecycle,
+conditional ETag writes, atomic PATCH and server-side application sessions.
+
+Verified with 24 Python checks and 15 actual Keycloak/Chromium workflows. A separate
+SCIM HTTP client deactivates a signed-in person or removes workspace membership;
+the existing application session is refused. Reactivation requires a fresh login.
+
+All identities are synthetic. This is a local reference, with no Okta/Entra
+certification, SAML, MFA setup, global provider logout or production hosting claim.
+
+[Explore the real sign-in flow, provisioning and access-revocation evidence →](https://github.com/SemmAlexx/directorygate)
+
+<a href="https://github.com/SemmAlexx/directorygate"><img src="https://raw.githubusercontent.com/SemmAlexx/directorygate/c15d9aa4aeb13a816d42164a5c61611a284f105a/docs/images/directory.png" alt="Actual DirectoryGate workspace after real local Keycloak sign-in, showing synthetic directory members and access groups" width="800"></a>
+
 ## CreditLens — Snowflake Compute Evidence
 
 An original Python, FastAPI and React workbench for offline Snowflake-shaped CSV
