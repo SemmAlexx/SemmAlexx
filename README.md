@@ -50,7 +50,9 @@ application's source remains private; the repository documents the demonstration
 
 <a href="https://github.com/SemmAlexx/scrapeflow-showcase"><img src="https://raw.githubusercontent.com/SemmAlexx/scrapeflow-showcase/22fa4b4f2cfa0eaefa485e3211cb331928e2cb0d/docs/images/native-results.png" alt="Actual native ScrapeFlow window showing six synthetic records from two local pages" width="800"></a>
 
-## Open-source maintenance — Vue Range Slider
+## Open-source component maintenance
+
+**Vue Range Slider (Vue 2).**
 
 A focused contribution to the MIT-licensed
 [xwpongithub/vue-range-slider](https://github.com/xwpongithub/vue-range-slider)
@@ -62,6 +64,15 @@ event-listener cleanup, a reproducible local demo and 13 Chromium regression che
 Vue 2 is legacy; mobile checks use browser emulation, not physical-device certification.
 
 [Review the changes, attribution and interaction demo →](https://github.com/SemmAlexx/vue-range-slider)
+
+**Vue Simple Range Slider (Vue 3 / TypeScript).**
+An attributed maintenance fork of
+[mohamadkhani/vue-simple-range-slider](https://github.com/mohamadkhani/vue-simple-range-slider),
+by Mohamad Khani. This update corrects numeric slot values, uses scoped pointer
+capture, cleans up component resources and provides a typed local demo with
+component and browser checks. The underlying slider design remains upstream work.
+
+[Review the Vue 3 component, real captures and verification →](https://github.com/SemmAlexx/vue-simple-range-slider)
 
 ---
 
