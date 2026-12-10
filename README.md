@@ -1,6 +1,6 @@
 # SemmAlexx
 
-Interactive websites · Flutter applications · Python integrations
+Interactive websites · Flutter applications · Python automation
 
 Selected public work with source code, real screenshots and local run instructions.
 The repositories describe what is implemented, what was checked and what remains
@@ -36,6 +36,20 @@ presentation placeholders.
 
 <a href="https://github.com/SemmAlexx/reelpilot-ai"><img src="https://raw.githubusercontent.com/SemmAlexx/reelpilot-ai/69da28f6baa6067da31c9ca2ed74c9aabb5aa716/docs/images/create-web-demo.png" alt="Actual Flutter web demo capture of the ReelPilot content creation form" width="260"></a>
 
+## ScrapeFlow — Desktop Data Extraction
+
+A Python / PySide6 desktop scraping prototype with configurable CSS fields,
+pagination, HTTP and Chromium modes, and structured table results.
+
+The public showcase includes a runnable synthetic catalog, two real native macOS
+captures and observed records. A controlled run collected six records from two
+pages; CSV, Excel and project-configuration round trips were checked. The desktop
+application's source remains private; the repository documents the demonstration.
+
+[Explore the desktop showcase and observed results →](https://github.com/SemmAlexx/scrapeflow-showcase)
+
+<a href="https://github.com/SemmAlexx/scrapeflow-showcase"><img src="https://raw.githubusercontent.com/SemmAlexx/scrapeflow-showcase/22fa4b4f2cfa0eaefa485e3211cb331928e2cb0d/docs/images/native-results.png" alt="Actual native ScrapeFlow window showing six synthetic records from two local pages" width="800"></a>
+
 ## Open-source maintenance — Vue Range Slider
 
 A focused contribution to the MIT-licensed
@@ -52,4 +66,4 @@ Vue 2 is legacy; mobile checks use browser emulation, not physical-device certif
 ---
 
 **Technologies used in these repositories:** Astro, React, TypeScript, Three.js,
-Flutter, Dart, Python, Vue and Playwright.
+Flutter, Dart, Python, PySide6, Vue and Playwright.
