@@ -6,6 +6,23 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## CiteDesk — Local Document Q&A
+
+An original React / TypeScript and FastAPI knowledge workspace with PDF uploads,
+MiniLM semantic search combined with SQLite FTS5, and actual local Qwen3 generation
+through MLX. Answers link to inspectable source passages and original PDF pages.
+Includes source selection, deduplication, conversation history, cancellation and
+JSON evidence exports. An explicitly labeled source-quotes mode works without an LLM.
+
+Verified English / Apple Silicon demonstration using synthetic documents. The
+published model evaluation passed 15/17 checks and retrieved the expected page in
+12/12 answerable cases; two invalid citation outputs were withheld with evidence
+retained. Authentication and public service hosting are outside this demo.
+
+[Explore the app, evaluation results and local setup →](https://github.com/SemmAlexx/citedesk)
+
+<a href="https://github.com/SemmAlexx/citedesk"><img src="https://raw.githubusercontent.com/SemmAlexx/citedesk/93793bf11cac51eee39ff06e7172a3df61f46275/docs/images/answer-evidence.png" alt="Actual CiteDesk local model answer with an inspectable PDF source passage and original page text" width="800"></a>
+
 ## AuditPilot — Browser Evidence Workspace
 
 An original React / TypeScript and FastAPI application with a SQLite run queue,
@@ -93,4 +110,4 @@ component and browser checks. The underlying slider design remains upstream work
 ---
 
 **Technologies used in these repositories:** Astro, React, TypeScript, Three.js,
-Flutter, Dart, Python, FastAPI, SQLite, PySide6, Vue and Playwright.
+Flutter, Dart, Python, FastAPI, SQLite, ONNX, MLX, PySide6, Vue and Playwright.
