@@ -6,6 +6,22 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## AuditPilot — Browser Evidence Workspace
+
+An original React / TypeScript and FastAPI application with a SQLite run queue,
+real Chromium observations and downloadable HTML, CSV and JSON reports.
+Accept and reject run in separate fresh browser contexts. Includes CSV imports,
+progress, cancellation, persistent history and a responsive evidence viewer.
+
+The working demo is deliberately limited to three bundled synthetic consent
+scenarios. It records cookie metadata, storage key names, request metadata and
+actual screenshots; it does not scan arbitrary websites or certify legal compliance.
+Verified with 15 contract checks, a native browser/restart scenario and 10 UI scenarios.
+
+[Explore the application, real report and local setup →](https://github.com/SemmAlexx/auditpilot)
+
+<a href="https://github.com/SemmAlexx/auditpilot"><img src="https://raw.githubusercontent.com/SemmAlexx/auditpilot/e60010bf4c2d6315d6647e7f9519c6bbb9416d49/docs/images/workspace.png" alt="Actual AuditPilot workspace showing a completed local Chromium audit across three synthetic consent scenarios" width="800"></a>
+
 ## QEVRION — Interactive 3D Website
 
 An Astro, React and TypeScript website with a Three.js planet, scroll-driven
@@ -77,4 +93,4 @@ component and browser checks. The underlying slider design remains upstream work
 ---
 
 **Technologies used in these repositories:** Astro, React, TypeScript, Three.js,
-Flutter, Dart, Python, PySide6, Vue and Playwright.
+Flutter, Dart, Python, FastAPI, SQLite, PySide6, Vue and Playwright.
