@@ -6,6 +6,23 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## CreditLens — Snowflake Compute Evidence
+
+An original Python, FastAPI and React workbench for offline Snowflake-shaped CSV
+metadata. Reconciles warehouse compute with decimal arithmetic, preserves null and
+recent attribution as unknown, ranks query costs independently, and records source
+references and fingerprints. Includes saved reports and HTML, JSON and CSV exports.
+
+Verified with 26 Python checks and 14 Chromium workflows, including real file
+imports, portable downloads and responsive layouts. All examples are synthetic.
+The extraction SQL was reviewed against documentation but has not been executed
+on a live Snowflake account. Cost scenarios are hypothetical, with no claimed
+production savings or automatic account changes.
+
+[Explore the compute review, evidence and local setup →](https://github.com/SemmAlexx/creditlens)
+
+<a href="https://github.com/SemmAlexx/creditlens"><img src="https://raw.githubusercontent.com/SemmAlexx/creditlens/939af5036b158b98315c1f60e1458a80b7579c3a/docs/screenshots/overview.png" alt="Actual CreditLens workbench showing synthetic compute credits reconciled into attributed, idle and unknown amounts" width="800"></a>
+
 ## OpsRelay — Multi-workspace Operations Hub
 
 An original PostgreSQL, FastAPI and React application for signed order intake,
