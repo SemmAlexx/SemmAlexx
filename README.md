@@ -1,0 +1,55 @@
+# SemmAlexx
+
+Interactive websites · Flutter applications · Python integrations
+
+Selected public work with source code, real screenshots and local run instructions.
+The repositories describe what is implemented, what was checked and what remains
+in development.
+
+## QEVRION — Interactive 3D Website
+
+An Astro, React and TypeScript website with a Three.js planet, scroll-driven
+scenes and a validated, file-based catalog implementation.
+
+**Highlights:** responsive navigation, WebGL/static fallbacks, reduced-motion
+handling, and source, unit and browser checks.
+
+Development snapshot: the public catalog is empty; no payment or account backend
+is included.
+
+[Explore the code and demo walkthrough →](https://github.com/SemmAlexx/qevrion-website)
+
+<a href="https://github.com/SemmAlexx/qevrion-website"><img src="https://raw.githubusercontent.com/SemmAlexx/qevrion-website/d4495355805b2929e07a9ec9ba908f582f90bb9b/docs/images/home-desktop.png" alt="Actual desktop browser capture of the QEVRION website" width="800"></a>
+
+## ReelPilot AI — Flutter Content Planning Prototype
+
+A Flutter/Dart application for choosing a topic, platform, style and duration,
+then reviewing a hook, script, caption and hashtags. Includes multilingual UI,
+local settings history and a separate optional Python integration.
+
+The default is a clearly labeled **offline template demo** with no provider calls.
+The Python AI path is included; live model output is not claimed as verified.
+The app does not render or publish videos, and account/payment controls are
+presentation placeholders.
+
+[Explore the app, backend and verification notes →](https://github.com/SemmAlexx/reelpilot-ai)
+
+<a href="https://github.com/SemmAlexx/reelpilot-ai"><img src="https://raw.githubusercontent.com/SemmAlexx/reelpilot-ai/69da28f6baa6067da31c9ca2ed74c9aabb5aa716/docs/images/create-web-demo.png" alt="Actual Flutter web demo capture of the ReelPilot content creation form" width="260"></a>
+
+## Open-source maintenance — Vue Range Slider
+
+A focused contribution to the MIT-licensed
+[xwpongithub/vue-range-slider](https://github.com/xwpongithub/vue-range-slider)
+component. This is an attributed maintenance fork; the original component and API
+are credited to their upstream authors.
+
+**Work in this fork:** active touch-drag scroll handling, keyboard focus isolation,
+event-listener cleanup, a reproducible local demo and 13 Chromium regression checks.
+Vue 2 is legacy; mobile checks use browser emulation, not physical-device certification.
+
+[Review the changes, attribution and interaction demo →](https://github.com/SemmAlexx/vue-range-slider)
+
+---
+
+**Technologies used in these repositories:** Astro, React, TypeScript, Three.js,
+Flutter, Dart, Python, Vue and Playwright.
