@@ -6,6 +6,30 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+For a focused first look, start with [appointment booking](https://github.com/SemmAlexx/slotharbor),
+[document review](https://github.com/SemmAlexx/invoicedock), or
+[workflow delivery](https://github.com/SemmAlexx/opsrelay). Each includes reproducible
+checks, actual evidence and a clear implementation boundary.
+
+## SlotHarbor — Appointment Booking
+
+An original Node.js and React booking reference with server-generated availability,
+IANA time-zone conversion, atomic overlap protection and private reschedule/cancel
+links. Includes a protected studio desk, real local SMTP capture, a durable
+notification outbox and downloadable calendar snapshots.
+
+Verified with 18 native/domain checks and 17 Chromium/HTTP workflows. Two
+independent SQLite connections and 18 concurrent HTTP requests contend for a slot;
+only one reservation succeeds. Actual SMTP failure/recovery is also tested.
+
+Includes a real recorded walkthrough, explicit acceptance criteria and a handover
+guide. The studio, guests and captured emails are synthetic/local; no payment,
+external calendar sync, external email delivery or production deployment is claimed.
+
+[Watch the real booking walkthrough](https://github.com/SemmAlexx/slotharbor/blob/39693a990b7796d2e819027989bcda782a2f8956/docs/walkthrough.webm) · [Explore the source and acceptance evidence →](https://github.com/SemmAlexx/slotharbor)
+
+<a href="https://github.com/SemmAlexx/slotharbor"><img src="https://raw.githubusercontent.com/SemmAlexx/slotharbor/39693a990b7796d2e819027989bcda782a2f8956/docs/images/booking.png" alt="Actual SlotHarbor appointment page with session selection, time-zone control and server-generated available slots in a synthetic reference studio" width="800"></a>
+
 ## InvoiceDock — OCR Invoice Review
 
 An original Node.js and React workspace with actual local Tesseract OCR and PDF
