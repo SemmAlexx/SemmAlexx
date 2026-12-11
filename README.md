@@ -1,22 +1,43 @@
 # SemmAlexx
 
-Web applications · Next.js & TypeScript · C#/.NET & Angular · Python automation · Flutter
+Web applications · Next.js & TypeScript · C#/.NET & Angular · Python automation & optimization · Flutter
 
 Selected public work with source code, real screenshots and local run instructions.
 The repositories describe what is implemented, what was checked and the scope of
-each release. The ten local products have distinct 1.2 interfaces and current screenshots; their original 1.0 videos are explicitly historical.
+each release. The ten 1.2 releases have distinct interfaces and current screenshots; their original 1.0 videos are explicitly historical.
 
 **[Published product walkthroughs and releases →](https://semmalexx.github.io/)**
 
 **Try a live product: [ScopeMint estimate studio](https://semmalexx.github.io/scopemint/).**
 Create an estimate, download its PDF and reopen it offline after the initial load.
 
-For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/caselane).
-For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/rowport),
-[appointment booking](https://github.com/SemmAlexx/slotharbor),
-[document review](https://github.com/SemmAlexx/invoicedock), or
-[workflow delivery](https://github.com/SemmAlexx/opsrelay). Each includes reproducible
+For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/afterword).
+For mathematical planning, inspect the [Next Lot purchasing desk](https://github.com/SemmAlexx/next-lot).
+For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/first-pass),
+[appointment booking](https://github.com/SemmAlexx/open-hours),
+[document review](https://github.com/SemmAlexx/counterfoil), or
+[workflow delivery](https://github.com/SemmAlexx/dispatch). Each includes reproducible
 checks, actual evidence and a clear implementation boundary.
+
+
+## Next Lot — Forecasting & Constrained Purchasing
+
+An original Python, React and TypeScript purchasing desk with actual SciPy/HiGHS
+mixed-integer optimization. It compares three demand baselines over causal rolling
+origins, models dated stock receipts and chooses quantities under case packs,
+supplier minimums, freight and a shared cash cap. Insufficient history blocks
+automatic buying; quantity overrides need a reason before immutable approval.
+
+Verified with **49 numerical/domain/workflow checks and 14 real Chromium scenarios**,
+including exhaustive solver oracles, actual CSV uploads/downloads, stale-source and
+revision guards, and native process-restart persistence. On the original controlled
+sample, the $2,400 cash cap yields a $2,394 solver proposal; the recorded buyer
+review leaves an approved $2,366 proposal. These are synthetic results, not customer
+savings. Conditional scenarios are not service guarantees.
+
+[Explore the approved sample](https://semmalexx.github.io/next-lot/) · [Release 1.0](https://github.com/SemmAlexx/next-lot/releases/tag/v1.0.0) · [Method and boundaries](https://github.com/SemmAlexx/next-lot/blob/main/docs/METHOD.md) · [Source and checks](https://github.com/SemmAlexx/next-lot)
+
+<a href="https://semmalexx.github.io/next-lot/"><img src="https://raw.githubusercontent.com/SemmAlexx/next-lot/6d409ab0cf3edce4d721fd98d04836174a7bdf3c/docs/preview.png" alt="Actual Next Lot purchasing desk with original synthetic data, case packs and reviewed quantities" width="800"></a>
 
 ## ScopeMint — Live Estimate Studio
 
