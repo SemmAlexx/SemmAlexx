@@ -6,6 +6,26 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## VaultRail — ERC-4626 Contract Evidence
+
+An original Solidity, Node.js and React laboratory running on an actual local
+Anvil EVM. Includes an ERC-4626 vault built on OpenZeppelin, a deposit ceiling,
+approved entry receivers, separate guardian/manager roles and actual timelock
+scheduling, cancellation and execution. Inspect mined hashes, blocks and gas,
+and export evidence from synthetic positions.
+
+Verified with 22 unit/fuzz tests, three stateful invariant predicates across 8,192
+handler calls, and 17 Chromium/HTTP workflows. Includes callback reentrancy,
+fee-on-transfer rejection, pause with available exits, and early/replayed
+operation refusal.
+
+Mock tokens have no monetary value. This is a local reference, with no strategy,
+earned yield, external DeFi adapter, mainnet deployment or independent audit claim.
+
+[Explore the contracts, actual EVM evidence and reproducible checks →](https://github.com/SemmAlexx/vaultrail)
+
+<a href="https://github.com/SemmAlexx/vaultrail"><img src="https://raw.githubusercontent.com/SemmAlexx/vaultrail/6b5f16d79f4cb70b2dcecf88b0cb2c4aec2e9d1a/docs/images/overview.png" alt="Actual VaultRail local EVM laboratory showing synthetic vault positions, deposit limits and real mined transaction evidence" width="800"></a>
+
 ## DirectoryGate — Identity Lifecycle Workspace
 
 An original FastAPI and React application with actual local Keycloak OIDC sign-in
