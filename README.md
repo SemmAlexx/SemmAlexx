@@ -1,6 +1,6 @@
 # SemmAlexx
 
-Web applications · Go & OpenTelemetry · Next.js & TypeScript · C#/.NET & Angular · Python automation & optimization · Flutter
+Web applications · Java & PostgreSQL · Go & OpenTelemetry · Next.js & TypeScript · C#/.NET & Angular · Python automation & optimization · Flutter
 
 Selected public work with source code, real screenshots and local run instructions.
 The repositories describe what is implemented, what was checked and the scope of
@@ -12,6 +12,7 @@ each release. The ten 1.2 releases have distinct interfaces and current screensh
 Create an estimate, download its PDF and reopen it offline after the initial load.
 
 For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/afterword).
+For Java and PostgreSQL change review, inspect [Switchback](https://github.com/SemmAlexx/switchback).
 For Go and AI request reliability, inspect [Spillway](https://github.com/SemmAlexx/spillway).
 For mathematical planning, inspect the [Next Lot purchasing desk](https://github.com/SemmAlexx/next-lot).
 For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/first-pass),
@@ -21,6 +22,26 @@ For a focused first look, start with [CSV import and reconciliation](https://git
 checks, actual evidence and a clear implementation boundary.
 
 
+
+
+## Switchback — PostgreSQL Change Rehearsal
+
+An original Java/Spring Boot and Svelte/TypeScript workbench backed by actual
+PostgreSQL. Rehearse a trusted SQL pack on a snapshot restore, compare its reverse
+with the baseline, verify the backup independently and approve exact evidence.
+Target changes and a durable operation stamp commit together. An uncertain
+acknowledgement is reconciled without repeating the SQL.
+
+Verified with **49 JUnit cases (18 real PostgreSQL integration cases), 17 Chromium
+scenarios and 27 native checks**, including actual JVM kills before/after COMMIT.
+Includes drift gates, role boundaries, review notes and evidence downloads.
+The public viewer is read-only recorded synthetic evidence; the full backend
+runs locally. No production deployment, PITR/HA, hostile SQL sandbox or regulatory
+certification is claimed.
+
+[Inspect actual database evidence](https://semmalexx.github.io/switchback/) · [Release 1.0](https://github.com/SemmAlexx/switchback/releases/tag/v1.0.0) · [Scope](https://github.com/SemmAlexx/switchback/blob/main/docs/SCOPE.md) · [Source and checks](https://github.com/SemmAlexx/switchback)
+
+<a href="https://semmalexx.github.io/switchback/"><img src="https://raw.githubusercontent.com/SemmAlexx/switchback/da50b9a74f76820c796797cc98167535e9798448/docs/images/workbook.jpg" alt="Actual Switchback PostgreSQL SQL workbook" width="800"></a>
 
 ## Spillway — Go AI Streaming Gateway
 
