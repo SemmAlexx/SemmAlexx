@@ -6,6 +6,26 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+## InvoiceDock — OCR Invoice Review
+
+An original Node.js and React workspace with actual local Tesseract OCR and PDF
+rasterization. Includes source-row highlights, purchase-order / goods-received
+matching, integer-cent checks, duplicate detection, versioned corrections, human
+approval/rejection, cumulative quantity allocation and approved-only CSV export.
+
+Verified with 23 domain/persistence checks, 21 Chromium/HTTP workflows and 63/63
+field-group matches on seven controlled synthetic documents. Original OCR and
+reviewer changes remain separate in exported evidence. Unknown-layout and blank
+examples retain missing fields and cannot be approved.
+
+This is a local single-operator reference, without live email/accounting
+connections, payment execution or tax-compliance claims. The controlled OCR result
+is not general accuracy on arbitrary or handwritten invoices.
+
+[Explore actual document recognition, matching and review evidence →](https://github.com/SemmAlexx/invoicedock)
+
+<a href="https://github.com/SemmAlexx/invoicedock"><img src="https://raw.githubusercontent.com/SemmAlexx/invoicedock/7dd5359af07ef6c0fb919a659df401a375057eff/docs/images/overview.png" alt="Actual InvoiceDock local OCR workspace with a synthetic invoice, original rendered page, extracted fields and human review controls" width="800"></a>
+
 ## VaultRail — ERC-4626 Contract Evidence
 
 An original Solidity, Node.js and React laboratory running on an actual local
