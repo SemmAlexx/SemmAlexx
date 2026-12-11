@@ -6,10 +6,31 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
-For a focused first look, start with [appointment booking](https://github.com/SemmAlexx/slotharbor),
+For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/rowport),
+[appointment booking](https://github.com/SemmAlexx/slotharbor),
 [document review](https://github.com/SemmAlexx/invoicedock), or
 [workflow delivery](https://github.com/SemmAlexx/opsrelay). Each includes reproducible
 checks, actual evidence and a clear implementation boundary.
+
+## RowPort — CSV Import & Reconciliation
+
+An original Node.js and React reference that imports CSV into actual PostgreSQL.
+Includes explicit column mapping, source fingerprints, dry-run decisions,
+quarantine reasons, atomic application, reconciliation receipts and evidence
+exports. Repeated application reuses the completed batch.
+
+Verified with 22 Node/domain/PostgreSQL checks and 16 Chromium/HTTP workflows.
+Concurrent clients apply a plan once; stale target snapshots are refused. Rollback
+checks every affected contact before writing, preserving later edits and retaining
+source and change history.
+
+Includes an actual recorded walkthrough and handover guide. This is a bounded,
+local single-operator reference with synthetic contacts; no external CRM connector,
+production deployment or customer migration is claimed.
+
+[Watch the real import walkthrough](https://github.com/SemmAlexx/rowport/blob/8eb0287a732787104197ac9d56428a587a33fc4a/docs/demo.webm) · [Explore the source and PostgreSQL acceptance evidence →](https://github.com/SemmAlexx/rowport)
+
+<a href="https://github.com/SemmAlexx/rowport"><img src="https://raw.githubusercontent.com/SemmAlexx/rowport/8eb0287a732787104197ac9d56428a587a33fc4a/docs/preview.png" alt="Actual RowPort local PostgreSQL reference showing explicit CSV mapping, create/update/unchanged/quarantine counts and synthetic source-row decisions" width="800"></a>
 
 ## SlotHarbor — Appointment Booking
 
@@ -228,5 +249,5 @@ component and browser checks. The underlying slider design remains upstream work
 
 ---
 
-**Technologies used in these repositories:** Astro, React, TypeScript, Three.js,
+**Technologies used in these repositories:** Astro, React, TypeScript, Node.js, Three.js,
 Flutter, Dart, Python, FastAPI, PostgreSQL, SQLite, ONNX, MLX, PySide6, Vue and Playwright.
