@@ -1,6 +1,6 @@
 # SemmAlexx
 
-Web applications · Next.js & TypeScript · C#/.NET & Angular · Python automation & optimization · Flutter
+Web applications · Go & OpenTelemetry · Next.js & TypeScript · C#/.NET & Angular · Python automation & optimization · Flutter
 
 Selected public work with source code, real screenshots and local run instructions.
 The repositories describe what is implemented, what was checked and the scope of
@@ -12,6 +12,7 @@ each release. The ten 1.2 releases have distinct interfaces and current screensh
 Create an estimate, download its PDF and reopen it offline after the initial load.
 
 For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/afterword).
+For Go and AI request reliability, inspect [Spillway](https://github.com/SemmAlexx/spillway).
 For mathematical planning, inspect the [Next Lot purchasing desk](https://github.com/SemmAlexx/next-lot).
 For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/first-pass),
 [appointment booking](https://github.com/SemmAlexx/open-hours),
@@ -19,6 +20,25 @@ For a focused first look, start with [CSV import and reconciliation](https://git
 [workflow delivery](https://github.com/SemmAlexx/dispatch). Each includes reproducible
 checks, actual evidence and a clear implementation boundary.
 
+
+
+## Spillway — Go AI Streaming Gateway
+
+An original Go/SQLite gateway and React/TypeScript request workspace with actual
+local Qwen3 inference through MLX. Each upstream attempt needs a durable project
+quota reservation. Fallback is allowed before content; a partial stream is kept
+and never mixed with another answer. Includes cache/idempotency boundaries,
+project-scoped client keys, versioned policy review and real OpenTelemetry export.
+
+Verified with **40 Go cases including subcases, 16 Chromium scenarios and 20 native
+checks**, including actual model output, client cancellation, SIGKILL/restart and
+matching traces received by an official Collector. Quota units are local controls,
+not a billing guarantee. Both routes use the same local model; independent-provider
+availability, live paid-provider integrations and production hosting are not claimed.
+
+[Inspect recorded native requests](https://semmalexx.github.io/spillway/) · [Release 1.0](https://github.com/SemmAlexx/spillway/releases/tag/v1.0.0) · [Scope and protocol](https://github.com/SemmAlexx/spillway/blob/main/docs/SCOPE.md) · [Source and checks](https://github.com/SemmAlexx/spillway)
+
+<a href="https://semmalexx.github.io/spillway/"><img src="https://raw.githubusercontent.com/SemmAlexx/spillway/b7f92050b7023ae6a1b1e490f36df03b406c3399/docs/preview.jpg" alt="Actual Spillway Go gateway showing a failed primary route, successful real-model fallback and accounted quota" width="800"></a>
 
 ## Next Lot — Forecasting & Constrained Purchasing
 
