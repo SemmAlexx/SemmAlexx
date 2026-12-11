@@ -1,10 +1,13 @@
 # SemmAlexx
 
-Web applications · C#/.NET & Angular · Python automation · Flutter
+Web applications · Next.js & TypeScript · C#/.NET & Angular · Python automation · Flutter
 
 Selected public work with source code, real screenshots and local run instructions.
-The repositories describe what is implemented, what was checked and what remains
-in development.
+The repositories describe what is implemented, what was checked and the scope of
+each release.
+
+**Try a live product: [ScopeMint estimate studio](https://semmalexx.github.io/scopemint/).**
+Create an estimate, download its PDF and reopen it offline after the initial load.
 
 For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/caselane).
 For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/rowport),
@@ -12,6 +15,26 @@ For a focused first look, start with [CSV import and reconciliation](https://git
 [document review](https://github.com/SemmAlexx/invoicedock), or
 [workflow delivery](https://github.com/SemmAlexx/opsrelay). Each includes reproducible
 checks, actual evidence and a clear implementation boundary.
+
+## ScopeMint — Live Estimate Studio
+
+A released, original Next.js and TypeScript tool for creating estimates and
+downloading real PDF documents. Includes exact minor-unit calculations, IndexedDB
+storage, read-only final versions, revisions, archive/restore and validated JSON
+backups. Its PWA cache supports reopening estimates and generating PDFs offline.
+
+Verified with 19 domain/PDF checks and 21 Chromium scenarios before deployment.
+The public site was then checked in a fresh browser: PDF download, backup restore,
+offline reload and PDF generation, plus a mobile layout without horizontal overflow.
+
+Version 1.0 completes the documented single-browser workflow. Data stays in that
+browser profile; users keep backups and share PDFs themselves. This self-initiated
+product uses synthetic public examples. No cloud sync, payments, paid customer
+deployment or customer usage is claimed.
+
+[Open the live app](https://semmalexx.github.io/scopemint/) · [Release 1.0](https://github.com/SemmAlexx/scopemint/releases/tag/v1.0.0) · [Watch the workflow](https://github.com/SemmAlexx/scopemint/blob/a6eeee8dcf32f3e2c2d24c0145b29c84ef60d035/docs/walkthrough.webm) · [Source and acceptance evidence →](https://github.com/SemmAlexx/scopemint)
+
+<a href="https://semmalexx.github.io/scopemint/"><img src="https://raw.githubusercontent.com/SemmAlexx/scopemint/a6eeee8dcf32f3e2c2d24c0145b29c84ef60d035/docs/preview.png" alt="Actual ScopeMint public estimate studio showing synthetic line items, discount, tax and the exact total" width="800"></a>
 
 ## CaseLane — .NET & Angular Support Workspace
 
