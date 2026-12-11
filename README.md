@@ -105,14 +105,15 @@ external calendar sync, external email delivery or production deployment is clai
 
 ## InvoiceDock — OCR Invoice Review
 
-**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/invoicedock/) · [Download and run](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/invoicedock/blob/abf243b8138751b1c7b70cd87eb27e25ca283036/docs/USER_GUIDE.md)
+**Local release 1.1:** [Watch the workflow](https://semmalexx.github.io/invoicedock/) · [Download and run](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.1.0) · [User guide](https://github.com/SemmAlexx/invoicedock/blob/e1ba1b402d0aaa1309e7effac952fbd8ae7f7ca9/docs/USER_GUIDE.md)
 
-An original Node.js and React workspace with actual local Tesseract OCR and PDF
-rasterization. Includes source-row highlights, purchase-order / goods-received
+A document-first Node.js and React review bench with actual local Tesseract OCR
+and PDF rasterization. The original invoice sits beside its continuous review
+inspector. Includes source-row highlights, purchase-order / goods-received
 matching, integer-cent checks, duplicate detection, versioned corrections, human
 approval/rejection, cumulative quantity allocation and approved-only CSV export.
 
-Verified with 23 domain/persistence checks, 21 Chromium/HTTP workflows and 63/63
+Verified with 23 domain/persistence checks, 22 Chromium/HTTP workflows and 63/63
 field-group matches on seven controlled synthetic documents. Original OCR and
 reviewer changes remain separate in exported evidence. Unknown-layout and blank
 examples retain missing fields and cannot be approved.
@@ -123,7 +124,7 @@ is not general accuracy on arbitrary or handwritten invoices.
 
 [Explore actual document recognition, matching and review evidence →](https://github.com/SemmAlexx/invoicedock)
 
-<a href="https://github.com/SemmAlexx/invoicedock"><img src="https://raw.githubusercontent.com/SemmAlexx/invoicedock/abf243b8138751b1c7b70cd87eb27e25ca283036/docs/images/overview.png" alt="Actual InvoiceDock local OCR workspace with a synthetic invoice, original rendered page, extracted fields and human review controls" width="800"></a>
+<a href="https://github.com/SemmAlexx/invoicedock"><img src="https://raw.githubusercontent.com/SemmAlexx/invoicedock/e1ba1b402d0aaa1309e7effac952fbd8ae7f7ca9/docs/images/overview.png" alt="Actual InvoiceDock local OCR workspace with a synthetic invoice, original rendered page, extracted fields and human review controls" width="800"></a>
 
 ## VaultRail — ERC-4626 Contract Evidence
 
