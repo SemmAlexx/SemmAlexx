@@ -1,16 +1,37 @@
 # SemmAlexx
 
-Interactive websites · Flutter applications · Python automation
+Web applications · C#/.NET & Angular · Python automation · Flutter
 
 Selected public work with source code, real screenshots and local run instructions.
 The repositories describe what is implemented, what was checked and what remains
 in development.
 
+For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/caselane).
 For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/rowport),
 [appointment booking](https://github.com/SemmAlexx/slotharbor),
 [document review](https://github.com/SemmAlexx/invoicedock), or
 [workflow delivery](https://github.com/SemmAlexx/opsrelay). Each includes reproducible
 checks, actual evidence and a clear implementation boundary.
+
+## CaseLane — .NET & Angular Support Workspace
+
+An original C# / ASP.NET Core and Angular application with actual PostgreSQL,
+Entity Framework Core and authenticated SignalR WebSockets. Includes customer and
+agent views, two synthetic company workspaces, private team notes, ownership,
+elapsed-UTC first-response targets and role-filtered history exports.
+
+Verified with 23 C#/PostgreSQL checks and 21 Chromium/HTTP scenarios. Independent
+writers contend for the same version; one commits and one is refused. Separate
+browsers verify live public replies, private-note exclusion, and notification
+isolation from other customers, companies and revoked sessions.
+
+Includes an actual walkthrough, generated OpenAPI route/request contract and
+handover guide. Local reference with synthetic users and cases; no external email,
+production hosting, SQL Server/Azure integration or customer deployment is claimed.
+
+[Watch the actual support walkthrough](https://github.com/SemmAlexx/caselane/blob/e47a494d7887d60c1b10403c876cccfec9cbce56/docs/demo.webm) · [Explore the C# / Angular source and acceptance evidence →](https://github.com/SemmAlexx/caselane)
+
+<a href="https://github.com/SemmAlexx/caselane"><img src="https://raw.githubusercontent.com/SemmAlexx/caselane/e47a494d7887d60c1b10403c876cccfec9cbce56/docs/preview.png" alt="Actual CaseLane C# and Angular support desk showing a synthetic conversation, private internal note, first-response target and agent ownership" width="800"></a>
 
 ## RowPort — CSV Import & Reconciliation
 
@@ -249,5 +270,5 @@ component and browser checks. The underlying slider design remains upstream work
 
 ---
 
-**Technologies used in these repositories:** Astro, React, TypeScript, Node.js, Three.js,
+**Technologies used in these repositories:** Astro, React, TypeScript, Node.js, C#, ASP.NET Core, Angular, EF Core, SignalR, Three.js,
 Flutter, Dart, Python, FastAPI, PostgreSQL, SQLite, ONNX, MLX, PySide6, Vue and Playwright.
