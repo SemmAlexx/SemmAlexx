@@ -8,9 +8,9 @@ when a workflow needs an operator interface.
 
 Start with these original, independently runnable portfolio cases:
 
+- [Crosswalk](https://github.com/SemmAlexx/crosswalk): customer/order backfill, conditional API delivery and inspectable recovery.
 - [Tracefield](https://github.com/SemmAlexx/tracefield): local data inventories, fully masked findings and exact incremental reuse.
 - [Dispatch](https://github.com/SemmAlexx/dispatch): signed intake, durable delivery and inspectable receiver receipts.
-- [Commonplace](https://github.com/SemmAlexx/commonplace): document retrieval, source-page evidence and optional local generation.
 
 **[Inspect published workflows and releases →](https://semmalexx.github.io/)**
 
@@ -18,6 +18,26 @@ These are self-initiated products developed with AI assistance, with actual capt
 reproducible checks and explicit scope. The additional cases below preserve their own
 technology choices and release boundaries; they are implementation evidence rather
 than a claim of customer deployments or equal specialization in every language.
+
+## Crosswalk — Customer & Order Integration
+
+An original Python/FastAPI and React operator desk connecting two independent
+owned REST applications, each with its own SQLite file. Capture existing customer
+and order versions, map exact fields and minor units, deliver parents first,
+retain retryable/uncertain outcomes and review independent CRM edits before a
+conditional replacement. Recovery reads a durable operation receipt instead of
+blindly repeating the write.
+
+Verified with **38 Python contract cases, 10 actual Chromium workflows and 28
+native HTTP assertions**, including a real SIGKILL after a CRM commit. The public
+viewer contains the actual 16-event synthetic case, with two real reconciliation
+downloads. The complete integration runs locally. The owned reference CRM is
+original code; no HubSpot, Salesforce, client account or production deployment is
+claimed. One-way mappings and a 1,000-event boundary are documented.
+
+[Inspect actual API evidence](https://semmalexx.github.io/crosswalk/) · [Release 1.0](https://github.com/SemmAlexx/crosswalk/releases/tag/v1.0.0) · [Integration contract](https://github.com/SemmAlexx/crosswalk/blob/main/docs/CONTRACT.md) · [Source and checks](https://github.com/SemmAlexx/crosswalk)
+
+<a href="https://semmalexx.github.io/crosswalk/"><img src="https://raw.githubusercontent.com/SemmAlexx/crosswalk/9bdafb7b5ca5e2f150be80a8d96212effb84233d/docs/images/workbench.jpg" alt="Actual Crosswalk operator with source versions and verified reference CRM receipts" width="800"></a>
 
 ## Tracefield — Python Data Inventory
 
