@@ -1,28 +1,41 @@
 # SemmAlexx
 
-Web applications · Java & PostgreSQL · Go & OpenTelemetry · Next.js & TypeScript · C#/.NET & Angular · Python automation & optimization · Flutter
+**Python Automation & API Integrations**
 
-Selected public work with source code, real screenshots and local run instructions.
-The repositories describe what is implemented, what was checked and the scope of
-each release. The ten 1.2 releases have distinct interfaces and current screenshots; their original 1.0 videos are explicitly historical.
+I build data workflows, API backends and practical web interfaces for business operations.
+The core stack is Python/FastAPI, SQL/SQLite or PostgreSQL, and React/TypeScript
+when a workflow needs an operator interface.
 
-**[Published product walkthroughs and releases →](https://semmalexx.github.io/)**
+Start with these original, independently runnable portfolio cases:
 
-**Try a live product: [ScopeMint estimate studio](https://semmalexx.github.io/scopemint/).**
-Create an estimate, download its PDF and reopen it offline after the initial load.
+- [Tracefield](https://github.com/SemmAlexx/tracefield): local data inventories, fully masked findings and exact incremental reuse.
+- [Dispatch](https://github.com/SemmAlexx/dispatch): signed intake, durable delivery and inspectable receiver receipts.
+- [Commonplace](https://github.com/SemmAlexx/commonplace): document retrieval, source-page evidence and optional local generation.
 
-For C#/.NET and Angular, see the [support workspace](https://github.com/SemmAlexx/afterword).
-For Java and PostgreSQL change review, inspect [Switchback](https://github.com/SemmAlexx/switchback).
-For Go and AI request reliability, inspect [Spillway](https://github.com/SemmAlexx/spillway).
-For mathematical planning, inspect the [Next Lot purchasing desk](https://github.com/SemmAlexx/next-lot).
-For a focused first look, start with [CSV import and reconciliation](https://github.com/SemmAlexx/first-pass),
-[appointment booking](https://github.com/SemmAlexx/open-hours),
-[document review](https://github.com/SemmAlexx/counterfoil), or
-[workflow delivery](https://github.com/SemmAlexx/dispatch). Each includes reproducible
-checks, actual evidence and a clear implementation boundary.
+**[Inspect published workflows and releases →](https://semmalexx.github.io/)**
 
+These are self-initiated products developed with AI assistance, with actual captures,
+reproducible checks and explicit scope. The additional cases below preserve their own
+technology choices and release boundaries; they are implementation evidence rather
+than a claim of customer deployments or equal specialization in every language.
 
+## Tracefield — Python Data Inventory
 
+An original Python/FastAPI and React/TypeScript workbench backed by SQLite.
+Upload CSV, flat JSONL or standalone SQLite snapshots, inspect fully masked
+candidate findings, retain reasoned review decisions and export real JSON/CSV/HTML
+evidence. Matching input and detector/adapter fingerprints can reuse observations;
+a changed source is read again. Interrupted work is retained without automatic replay.
+
+Verified with **51 Python cases, 15 actual Chromium scenarios and 29 native
+assertions**, including a real process kill and restart. The public viewer contains
+six actual synthetic local runs. Candidate patterns require review and do not
+certify identity validity, complete personal-data discovery or compliance. The full
+backend runs locally; no cloud connector or production deployment is claimed.
+
+[Inspect masked native evidence](https://semmalexx.github.io/tracefield/) · [Release 1.0](https://github.com/SemmAlexx/tracefield/releases/tag/v1.0.0) · [Detector contract](https://github.com/SemmAlexx/tracefield/blob/main/docs/DETECTORS.md) · [Source and checks](https://github.com/SemmAlexx/tracefield)
+
+<a href="https://semmalexx.github.io/tracefield/"><img src="https://raw.githubusercontent.com/SemmAlexx/tracefield/3c1784b8973b85783cdcf7bcf0d7554a6bd55c37/docs/images/inventory.jpg" alt="Actual Tracefield Python data inventory with original synthetic inputs" width="800"></a>
 
 ## Switchback — PostgreSQL Change Rehearsal
 
