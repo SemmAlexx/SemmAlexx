@@ -6,6 +6,8 @@ Selected public work with source code, real screenshots and local run instructio
 The repositories describe what is implemented, what was checked and the scope of
 each release.
 
+**[Published product walkthroughs and releases →](https://semmalexx.github.io/SemmAlexx/)**
+
 **Try a live product: [ScopeMint estimate studio](https://semmalexx.github.io/scopemint/).**
 Create an estimate, download its PDF and reopen it offline after the initial load.
 
@@ -38,6 +40,8 @@ deployment or customer usage is claimed.
 
 ## CaseLane — .NET & Angular Support Workspace
 
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/caselane/) · [Download and run](https://github.com/SemmAlexx/caselane/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/caselane/blob/94b3a41291eba9d8134b82b7bc5be31d8bcb440b/docs/USER_GUIDE.md)
+
 An original C# / ASP.NET Core and Angular application with actual PostgreSQL,
 Entity Framework Core and authenticated SignalR WebSockets. Includes customer and
 agent views, two synthetic company workspaces, private team notes, ownership,
@@ -52,11 +56,13 @@ Includes an actual walkthrough, generated OpenAPI route/request contract and
 handover guide. Local reference with synthetic users and cases; no external email,
 production hosting, SQL Server/Azure integration or customer deployment is claimed.
 
-[Watch the actual support walkthrough](https://github.com/SemmAlexx/caselane/blob/e47a494d7887d60c1b10403c876cccfec9cbce56/docs/demo.webm) · [Explore the C# / Angular source and acceptance evidence →](https://github.com/SemmAlexx/caselane)
+[Watch the actual support walkthrough](https://github.com/SemmAlexx/caselane/blob/94b3a41291eba9d8134b82b7bc5be31d8bcb440b/docs/demo.webm) · [Explore the C# / Angular source and acceptance evidence →](https://github.com/SemmAlexx/caselane)
 
-<a href="https://github.com/SemmAlexx/caselane"><img src="https://raw.githubusercontent.com/SemmAlexx/caselane/e47a494d7887d60c1b10403c876cccfec9cbce56/docs/preview.png" alt="Actual CaseLane C# and Angular support desk showing a synthetic conversation, private internal note, first-response target and agent ownership" width="800"></a>
+<a href="https://github.com/SemmAlexx/caselane"><img src="https://raw.githubusercontent.com/SemmAlexx/caselane/94b3a41291eba9d8134b82b7bc5be31d8bcb440b/docs/preview.png" alt="Actual CaseLane C# and Angular support desk showing a synthetic conversation, private internal note, first-response target and agent ownership" width="800"></a>
 
 ## RowPort — CSV Import & Reconciliation
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/rowport/) · [Download and run](https://github.com/SemmAlexx/rowport/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/rowport/blob/d61c988727a8bfd47246f2a61044ae0c2fa93a10/docs/USER_GUIDE.md)
 
 An original Node.js and React reference that imports CSV into actual PostgreSQL.
 Includes explicit column mapping, source fingerprints, dry-run decisions,
@@ -72,11 +78,13 @@ Includes an actual recorded walkthrough and handover guide. This is a bounded,
 local single-operator reference with synthetic contacts; no external CRM connector,
 production deployment or customer migration is claimed.
 
-[Watch the real import walkthrough](https://github.com/SemmAlexx/rowport/blob/8eb0287a732787104197ac9d56428a587a33fc4a/docs/demo.webm) · [Explore the source and PostgreSQL acceptance evidence →](https://github.com/SemmAlexx/rowport)
+[Watch the real import walkthrough](https://github.com/SemmAlexx/rowport/blob/d61c988727a8bfd47246f2a61044ae0c2fa93a10/docs/demo.webm) · [Explore the source and PostgreSQL acceptance evidence →](https://github.com/SemmAlexx/rowport)
 
-<a href="https://github.com/SemmAlexx/rowport"><img src="https://raw.githubusercontent.com/SemmAlexx/rowport/8eb0287a732787104197ac9d56428a587a33fc4a/docs/preview.png" alt="Actual RowPort local PostgreSQL reference showing explicit CSV mapping, create/update/unchanged/quarantine counts and synthetic source-row decisions" width="800"></a>
+<a href="https://github.com/SemmAlexx/rowport"><img src="https://raw.githubusercontent.com/SemmAlexx/rowport/d61c988727a8bfd47246f2a61044ae0c2fa93a10/docs/preview.png" alt="Actual RowPort local PostgreSQL reference showing explicit CSV mapping, create/update/unchanged/quarantine counts and synthetic source-row decisions" width="800"></a>
 
 ## SlotHarbor — Appointment Booking
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/slotharbor/) · [Download and run](https://github.com/SemmAlexx/slotharbor/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/slotharbor/blob/1f2ac9732118944e926709638dba4c34bcc53a5c/docs/USER_GUIDE.md)
 
 An original Node.js and React booking reference with server-generated availability,
 IANA time-zone conversion, atomic overlap protection and private reschedule/cancel
@@ -91,11 +99,13 @@ Includes a real recorded walkthrough, explicit acceptance criteria and a handove
 guide. The studio, guests and captured emails are synthetic/local; no payment,
 external calendar sync, external email delivery or production deployment is claimed.
 
-[Watch the real booking walkthrough](https://github.com/SemmAlexx/slotharbor/blob/39693a990b7796d2e819027989bcda782a2f8956/docs/walkthrough.webm) · [Explore the source and acceptance evidence →](https://github.com/SemmAlexx/slotharbor)
+[Watch the real booking walkthrough](https://github.com/SemmAlexx/slotharbor/blob/1f2ac9732118944e926709638dba4c34bcc53a5c/docs/walkthrough.webm) · [Explore the source and acceptance evidence →](https://github.com/SemmAlexx/slotharbor)
 
-<a href="https://github.com/SemmAlexx/slotharbor"><img src="https://raw.githubusercontent.com/SemmAlexx/slotharbor/39693a990b7796d2e819027989bcda782a2f8956/docs/images/booking.png" alt="Actual SlotHarbor appointment page with session selection, time-zone control and server-generated available slots in a synthetic reference studio" width="800"></a>
+<a href="https://github.com/SemmAlexx/slotharbor"><img src="https://raw.githubusercontent.com/SemmAlexx/slotharbor/1f2ac9732118944e926709638dba4c34bcc53a5c/docs/images/booking.png" alt="Actual SlotHarbor appointment page with session selection, time-zone control and server-generated available slots in a synthetic reference studio" width="800"></a>
 
 ## InvoiceDock — OCR Invoice Review
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/invoicedock/) · [Download and run](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/invoicedock/blob/abf243b8138751b1c7b70cd87eb27e25ca283036/docs/USER_GUIDE.md)
 
 An original Node.js and React workspace with actual local Tesseract OCR and PDF
 rasterization. Includes source-row highlights, purchase-order / goods-received
@@ -113,9 +123,11 @@ is not general accuracy on arbitrary or handwritten invoices.
 
 [Explore actual document recognition, matching and review evidence →](https://github.com/SemmAlexx/invoicedock)
 
-<a href="https://github.com/SemmAlexx/invoicedock"><img src="https://raw.githubusercontent.com/SemmAlexx/invoicedock/7dd5359af07ef6c0fb919a659df401a375057eff/docs/images/overview.png" alt="Actual InvoiceDock local OCR workspace with a synthetic invoice, original rendered page, extracted fields and human review controls" width="800"></a>
+<a href="https://github.com/SemmAlexx/invoicedock"><img src="https://raw.githubusercontent.com/SemmAlexx/invoicedock/abf243b8138751b1c7b70cd87eb27e25ca283036/docs/images/overview.png" alt="Actual InvoiceDock local OCR workspace with a synthetic invoice, original rendered page, extracted fields and human review controls" width="800"></a>
 
 ## VaultRail — ERC-4626 Contract Evidence
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/vaultrail/) · [Download and run](https://github.com/SemmAlexx/vaultrail/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/vaultrail/blob/bd35e861d48c113331132e304d3f97f893ef27f6/docs/USER_GUIDE.md)
 
 An original Solidity, Node.js and React laboratory running on an actual local
 Anvil EVM. Includes an ERC-4626 vault built on OpenZeppelin, a deposit ceiling,
@@ -133,9 +145,11 @@ earned yield, external DeFi adapter, mainnet deployment or independent audit cla
 
 [Explore the contracts, actual EVM evidence and reproducible checks →](https://github.com/SemmAlexx/vaultrail)
 
-<a href="https://github.com/SemmAlexx/vaultrail"><img src="https://raw.githubusercontent.com/SemmAlexx/vaultrail/6b5f16d79f4cb70b2dcecf88b0cb2c4aec2e9d1a/docs/images/overview.png" alt="Actual VaultRail local EVM laboratory showing synthetic vault positions, deposit limits and real mined transaction evidence" width="800"></a>
+<a href="https://github.com/SemmAlexx/vaultrail"><img src="https://raw.githubusercontent.com/SemmAlexx/vaultrail/bd35e861d48c113331132e304d3f97f893ef27f6/docs/images/overview.png" alt="Actual VaultRail local EVM laboratory showing synthetic vault positions, deposit limits and real mined transaction evidence" width="800"></a>
 
 ## DirectoryGate — Identity Lifecycle Workspace
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/directorygate/) · [Download and run](https://github.com/SemmAlexx/directorygate/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/directorygate/blob/fc8fd427f832ce2e2c4410e4a024d77c2386e66f/docs/USER_GUIDE.md)
 
 An original FastAPI and React application with actual local Keycloak OIDC sign-in
 using authorization code and PKCE. Includes two isolated identity realms, a
@@ -151,9 +165,11 @@ certification, SAML, MFA setup, global provider logout or production hosting cla
 
 [Explore the real sign-in flow, provisioning and access-revocation evidence →](https://github.com/SemmAlexx/directorygate)
 
-<a href="https://github.com/SemmAlexx/directorygate"><img src="https://raw.githubusercontent.com/SemmAlexx/directorygate/c15d9aa4aeb13a816d42164a5c61611a284f105a/docs/images/directory.png" alt="Actual DirectoryGate workspace after real local Keycloak sign-in, showing synthetic directory members and access groups" width="800"></a>
+<a href="https://github.com/SemmAlexx/directorygate"><img src="https://raw.githubusercontent.com/SemmAlexx/directorygate/fc8fd427f832ce2e2c4410e4a024d77c2386e66f/docs/images/directory.png" alt="Actual DirectoryGate workspace after real local Keycloak sign-in, showing synthetic directory members and access groups" width="800"></a>
 
 ## CreditLens — Snowflake Compute Evidence
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/creditlens/) · [Download and run](https://github.com/SemmAlexx/creditlens/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/creditlens/blob/6293cbb51ee7cd17dbd1b283006cbc217f0d5467/docs/USER_GUIDE.md)
 
 An original Python, FastAPI and React workbench for offline Snowflake-shaped CSV
 metadata. Reconciles warehouse compute with decimal arithmetic, preserves null and
@@ -168,9 +184,11 @@ production savings or automatic account changes.
 
 [Explore the compute review, evidence and local setup →](https://github.com/SemmAlexx/creditlens)
 
-<a href="https://github.com/SemmAlexx/creditlens"><img src="https://raw.githubusercontent.com/SemmAlexx/creditlens/939af5036b158b98315c1f60e1458a80b7579c3a/docs/screenshots/overview.png" alt="Actual CreditLens workbench showing synthetic compute credits reconciled into attributed, idle and unknown amounts" width="800"></a>
+<a href="https://github.com/SemmAlexx/creditlens"><img src="https://raw.githubusercontent.com/SemmAlexx/creditlens/6293cbb51ee7cd17dbd1b283006cbc217f0d5467/docs/screenshots/overview.png" alt="Actual CreditLens workbench showing synthetic compute credits reconciled into attributed, idle and unknown amounts" width="800"></a>
 
 ## OpsRelay — Multi-workspace Operations Hub
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/opsrelay/) · [Download and run](https://github.com/SemmAlexx/opsrelay/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/opsrelay/blob/90d19053f92368b75a463ff321c4e63cef0c0d3b/docs/USER_GUIDE.md)
 
 An original PostgreSQL, FastAPI and React application for signed order intake,
 role-bound approvals and durable webhook delivery. Includes authenticated company
@@ -188,9 +206,11 @@ availability are outside this release.
 
 [Explore the workflow, crash-recovery evidence and operational handover →](https://github.com/SemmAlexx/opsrelay)
 
-<a href="https://github.com/SemmAlexx/opsrelay"><img src="https://raw.githubusercontent.com/SemmAlexx/opsrelay/6417d5e3991376e3ff7c2a4d2e0a4c8611890d86/docs/images/overview.png" alt="Actual OpsRelay PostgreSQL workspace showing signed orders, approval queues and recorded delivery outcomes" width="800"></a>
+<a href="https://github.com/SemmAlexx/opsrelay"><img src="https://raw.githubusercontent.com/SemmAlexx/opsrelay/90d19053f92368b75a463ff321c4e63cef0c0d3b/docs/images/overview.png" alt="Actual OpsRelay PostgreSQL workspace showing signed orders, approval queues and recorded delivery outcomes" width="800"></a>
 
 ## CiteDesk — Local Document Q&A
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/citedesk/) · [Download and run](https://github.com/SemmAlexx/citedesk/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/citedesk/blob/15744a730c5ea1a272640849043dc84917c17235/docs/USER_GUIDE.md)
 
 An original React / TypeScript and FastAPI knowledge workspace with PDF uploads,
 MiniLM semantic search combined with SQLite FTS5, and actual local Qwen3 generation
@@ -205,9 +225,11 @@ retained. Authentication and public service hosting are outside this demo.
 
 [Explore the app, evaluation results and local setup →](https://github.com/SemmAlexx/citedesk)
 
-<a href="https://github.com/SemmAlexx/citedesk"><img src="https://raw.githubusercontent.com/SemmAlexx/citedesk/93793bf11cac51eee39ff06e7172a3df61f46275/docs/images/answer-evidence.png" alt="Actual CiteDesk local model answer with an inspectable PDF source passage and original page text" width="800"></a>
+<a href="https://github.com/SemmAlexx/citedesk"><img src="https://raw.githubusercontent.com/SemmAlexx/citedesk/15744a730c5ea1a272640849043dc84917c17235/docs/images/answer-evidence.png" alt="Actual CiteDesk local model answer with an inspectable PDF source passage and original page text" width="800"></a>
 
 ## AuditPilot — Browser Evidence Workspace
+
+**Local release 1.0:** [Watch the workflow](https://semmalexx.github.io/auditpilot/) · [Download and run](https://github.com/SemmAlexx/auditpilot/releases/tag/v1.0.0) · [User guide](https://github.com/SemmAlexx/auditpilot/blob/f21a6c5043d27ed9ab3a9d3373d2a1ec04de3711/docs/USER_GUIDE.md)
 
 An original React / TypeScript and FastAPI application with a SQLite run queue,
 real Chromium observations and downloadable HTML, CSV and JSON reports.
@@ -221,7 +243,7 @@ Verified with 15 contract checks, a native browser/restart scenario and 10 UI sc
 
 [Explore the application, real report and local setup →](https://github.com/SemmAlexx/auditpilot)
 
-<a href="https://github.com/SemmAlexx/auditpilot"><img src="https://raw.githubusercontent.com/SemmAlexx/auditpilot/e60010bf4c2d6315d6647e7f9519c6bbb9416d49/docs/images/workspace.png" alt="Actual AuditPilot workspace showing a completed local Chromium audit across three synthetic consent scenarios" width="800"></a>
+<a href="https://github.com/SemmAlexx/auditpilot"><img src="https://raw.githubusercontent.com/SemmAlexx/auditpilot/f21a6c5043d27ed9ab3a9d3373d2a1ec04de3711/docs/images/workspace.png" alt="Actual AuditPilot workspace showing a completed local Chromium audit across three synthetic consent scenarios" width="800"></a>
 
 ## QEVRION — Interactive 3D Website
 
