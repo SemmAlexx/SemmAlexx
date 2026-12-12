@@ -19,6 +19,26 @@ reproducible checks and explicit scope. The additional cases below preserve thei
 technology choices and release boundaries; they are implementation evidence rather
 than a claim of customer deployments or equal specialization in every language.
 
+## Daymark — Offline Android Service Visits
+
+A complementary mobile case: an original installable Flutter/Dart Android app
+with native SQLite drafts, six-item visit checklists, immutable completed
+revisions and real cached PDF/JSON exports. An optional owned Python reference
+receiver demonstrates explicit handover and receipt-first recovery after a lost
+acknowledgement. Pairing credentials remain in memory.
+
+Verified with **30 Flutter unit/widget cases, 16 Python cases and two actual
+Android emulator scenarios (17 checkpoints)**, including native SQLite,
+real local HTTP and a real force-stop/relaunch. The public browser view is
+read-only captured Android evidence; the APK is the editable offline app.
+Android 8.0/API 26+, ARM64 and x86_64. No iOS build, store publication, physical-device
+matrix or client deployment is claimed. The primary profile focus remains
+Python automation and API integrations.
+
+[Recorded Android evidence](https://semmalexx.github.io/daymark/) · [Installable Android APK](https://github.com/SemmAlexx/daymark/releases/tag/v1.0.0) · [Source and checks](https://github.com/SemmAlexx/daymark)
+
+<a href="https://semmalexx.github.io/daymark/"><img src="https://raw.githubusercontent.com/SemmAlexx/daymark/37e65cd27fc32a296486fbbb5e6a92fe7f204afb/docs/images/overview.jpg" alt="Actual Daymark Android emulator after completing a visit and saving a separate draft" width="800"></a>
+
 ## Crosswalk — Customer & Order Integration
 
 An original Python/FastAPI and React operator desk connecting two independent
